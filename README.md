@@ -59,9 +59,18 @@ ZingVita is a Java-based e-commerce application developed following the **Model-
 * Google OAuth
 * Session-based Authentication
 
-### Payment
+## 💳 Payment Gateway
 
-* Razorpay Payment Gateway
+The application integrates **Razorpay Payment Gateway** to provide a secure and seamless online payment experience.
+
+### Features
+
+* Secure Online Payments
+* Razorpay Checkout Integration
+* Order Payment Processing
+* Payment Verification
+* Transaction Success Flow
+* Order Confirmation Page
 
 ### Development Tools
 
